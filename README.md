@@ -5,8 +5,6 @@
 - 🌱 I’m currently learning about cybersecurity
 - 💬 Ask me about codes
 - 😄 Pronouns: she/her
-- ⚡ Fun fact: I find C more difficult than Java
-- ❤️ Hobbies: I love playing Stardew Valley and reading books
 
 <br>
 
